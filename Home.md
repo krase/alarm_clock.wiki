@@ -7,4 +7,8 @@ Welcome to the alarm_clock wiki!
 # Projects
 * [Weather display](https://github.com/G6EJD/ESP32-8266-ePaper-Weather-Display-Examples)
 * [ePaper lib](https://github.com/ZinggJM/GxEPD)
+* [ePaper lib2](https://www.esp32.com/viewtopic.php?t=2136)
+* [Door Sign(C't)](https://www.heise.de/ct/ausgabe/2018-2-Drahtloses-Tuerschild-mit-E-Paper-Display-3929847.html)
 
+# Humidity+Temp
+* [Sensirion SHT 31](https://www.aliexpress.com/item/1PCS-LOT-SHT31-Temperature-SHT31-D-Humidity-Sensor-module-Breakout-Weather-for-Arduino/32818799196.html)
