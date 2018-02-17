@@ -12,9 +12,10 @@ Welcome to the alarm_clock wiki!
 
 # Humidity+Temp
 * [Sensirion SHT 31](https://www.aliexpress.com/item/1PCS-LOT-SHT31-Temperature-SHT31-D-Humidity-Sensor-module-Breakout-Weather-for-Arduino/32818799196.html)
+* [SHT 31 at amazon](https://www.amazon.de/s/ref=nb_sb_noss?field-keywords=sht31)
 
 # stuff
-* wakeup sensor
+* wakeup touch
 * light sensor
 * front light
 * case
