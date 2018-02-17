@@ -1,4 +1,6 @@
 Welcome to the alarm_clock wiki!
+# ESP32 Dev Pinout
+http://randomnerdtutorials.com/getting-started-with-esp32/
 
 # Displays
 * [4.2zoll b/w with SPI](https://www.aliexpress.com/item/400x300-4-2inch-E-Ink-display-module-SPI-Without-backlight-Compatible-with-variuous-board-Ultra-low/32827172081.html?spm=a2g0s.9042311.0.0.rPQW1u)
