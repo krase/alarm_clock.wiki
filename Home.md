@@ -17,6 +17,7 @@ http://randomnerdtutorials.com/getting-started-with-esp32/
 * [SHT 31 at amazon](https://www.amazon.de/s/ref=nb_sb_noss?field-keywords=sht31)
 
 # stuff
+* [OTA](http://www.iotsharing.com/2017/05/how-to-update-firmware-ota-for-batch-esp32.html?m=1)
 * wakeup touch
 * light sensor
 * front light
