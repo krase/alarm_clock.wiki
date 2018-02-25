@@ -9,7 +9,7 @@ http://randomnerdtutorials.com/getting-started-with-esp32/
 # Projects
 * [Weather display](https://github.com/G6EJD/ESP32-8266-ePaper-Weather-Display-Examples)
 * [ePaper lib](https://github.com/ZinggJM/GxEPD)
-* [ePaper lib2](https://www.esp32.com/viewtopic.php?t=2136)
+* [ePaper lib2](https://www.esp32.com/viewtopic.php?t=2136) Seems to be fast
 * [Door Sign(C't)](https://www.heise.de/ct/ausgabe/2018-2-Drahtloses-Tuerschild-mit-E-Paper-Display-3929847.html)
 
 # Humidity+Temp
